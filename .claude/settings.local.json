@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm show @emotion/react version)",
+      "Bash(npm show @emotion/styled version)",
+      "Bash(npm show typescript version)",
+      "Bash(npm show ag-grid-community dist-tags)",
+      "Bash(npm show ag-grid-react dist-tags)",
+      "Bash(npm show ag-grid-community@35.1.0 peerDependencies)",
+      "Bash(npm show ag-grid-react@35.1.0 peerDependencies)",
+      "Bash(npm run test:screenshots)"
+    ]
+  }
+}
